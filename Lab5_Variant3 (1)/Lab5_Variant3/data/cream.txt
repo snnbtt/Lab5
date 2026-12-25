@@ -1,0 +1,9 @@
+8
+MarketA Lenina 15 2500
+MarketB Mira 20 2800
+MarketC Gagarina 25 3100
+MarketD Lenina 15 2400
+MarketE Mira 20 2800
+MarketF Mira 25 3000
+MarketG Centralnaya 15 2400
+MarketH Centralnaya 25 3200
